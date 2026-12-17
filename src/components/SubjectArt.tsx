@@ -244,6 +244,42 @@ const ODCMArt = () => (
   </g>
 );
 
+const HRDArt = () => (
+  <g>
+    {/* Development staircase — people rising step by step */}
+    {[0, 1, 2, 3].map(i => (
+      <rect key={i} x={112 + i * 44} y={136 - i * 24} width="40" height={24 + i * 24} rx="3"
+        fill={i === 3 ? RED : "none"} stroke={i === 3 ? RED : PAPER} strokeWidth="2.2" />
+    ))}
+    {[0, 1, 2, 3].map(i => (
+      <Person key={i} x={132 + i * 44} y={110 - i * 24} s={0.95} color={i === 3 ? RED : i === 2 ? PAPER : PAPER_SOFT} />
+    ))}
+    {/* Growth path over the steps */}
+    <path d="M118 120 Q190 70 262 34" {...S_SOFT} strokeDasharray="4 5" />
+    <path d="M262 34 l-12 2 M262 34 l-4 11" {...S_SOFT} />
+    {/* Sprout in a pot — growing potential */}
+    <g {...S}>
+      <path d="M304 160 l4 -20 h24 l4 20z" />
+      <path d="M320 140 V104" />
+    </g>
+    <path d="M320 118 q-16 -2 -18 -18 q16 2 18 18z" fill={RED} />
+    <path d="M320 110 q14 -4 16 -18 q-14 4 -16 18z" fill={PAPER_SOFT} />
+    {/* Scorecard clipboard — HRD audit */}
+    <g {...S}>
+      <rect x="300" y="28" width="34" height="44" rx="3" />
+      <path d="M310 28 v-4 h14 v4" />
+      <path d="M308 42 l3 3 l6 -6 M321 42 h7 M308 54 l3 3 l6 -6 M321 54 h7" strokeWidth={1.8} />
+    </g>
+    {/* Open book — learning */}
+    <g {...S_SOFT}>
+      <path d="M104 96 q12 -6 22 0 v22 q-10 -6 -22 0z M126 96 q10 -6 22 0 v22 q-12 -6 -22 0z" />
+    </g>
+    <Tag x={24} y={140} text="Learning" />
+    <Tag x={140} y={52} text="Development" />
+    <Tag x={196} y={186} text="Potential" color={PAPER_SOFT} />
+  </g>
+);
+
 const GHRArt = () => (
   <g>
     {/* Globe */}
@@ -357,6 +393,7 @@ export const SUBJECT_ART: Record<string, () => JSX.Element> = {
   bc: BCArt,
   odcm: ODCMArt,
   ghr: GHRArt,
+  hrd: HRDArt,
   "mba-eco": MBAEcoArt,
   "bba-eco": BBAEcoArt,
   "micro-eco": MicroEcoArt,
