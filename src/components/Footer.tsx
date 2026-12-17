@@ -121,6 +121,7 @@ const Footer = () => {
                 { label: "Business Communication", to: "/bc" },
                 { label: "Economics (MBA / BBA)", to: "/mba-economics" },
                 { label: "Micro Economics", to: "/micro-economics" },
+                { label: "Human Resource Development", to: "/hrd" },
                 { label: "International HRM", to: "/ghr" },
                 { label: "OD & Change Management", to: "/odcm" },
               ].map((link) => (

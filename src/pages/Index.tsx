@@ -53,6 +53,7 @@ const SUBJECT_HEX: Record<string, { color: string; bg: string }> = {
   bc:      { color: STEEL_DARK, bg: "#F2F1EF" },
   odcm:    { color: GOLD_TEXT,  bg: "#F7F4EF" },
   ghr:     { color: NAVY_DARK,  bg: "#E8E6E2" },
+  hrd:     { color: GOLD_TEXT,  bg: "#F7F4EF" },
   "mba-eco": { color: NAVY,     bg: "#E8E6E2" },
   "bba-eco": { color: STEEL_DARK, bg: "#F2F1EF" },
   "micro-eco": { color: GOLD_TEXT, bg: "#F7F4EF" },
@@ -464,7 +465,7 @@ const AudienceSplit = () => {
             eyebrow="MBA · BBA · PGDM · B.Com"
             icon={GraduationCap}
             title="Studying HR & Management this semester?"
-            body="Seven core subjects with semester-wise guidance — Principles of Management and Business Communication through OD & Change and International HRM."
+            body="Eight core subjects with semester-wise guidance — Principles of Management and Business Communication through HRD, OD & Change and International HRM."
             stats={[
               { label: "Subjects", value: String(PROGRAMME_VALUES.length) },
               { label: "Notes", value: n(mba.notes) },

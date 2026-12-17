@@ -43,7 +43,7 @@ const SEMESTER_GUIDE = [
     rows: [
       { sem: "Sem 1", subjects: ["Principles of Management", "Organisational Behaviour", "Business Communication", "Managerial Economics"] },
       { sem: "Sem 2", subjects: ["Human Resource Management", "Strategic Management"] },
-      { sem: "Sem 3–4 (HR specialisation)", subjects: ["OD & Change Management", "International HRM Practices"] },
+      { sem: "Sem 3–4 (HR specialisation)", subjects: ["Human Resource Development", "OD & Change Management", "International HRM Practices"] },
     ],
   },
 ];
@@ -112,13 +112,13 @@ const MBABBAPage = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="MBA / BBA HR & Management Studies — Notes, MCQs & Video Lectures"
-        description="Free semester-wise study resources for MBA, BBA, PGDM and B.Com students — HRM, Organisational Behaviour, Principles of Management, Strategic Management, Business Communication, OD & Change Management and International HRM notes, MCQ practice sets and video lectures."
+        description="Free semester-wise study resources for MBA, BBA, PGDM and B.Com students — HRM, Organisational Behaviour, Principles of Management, Strategic Management, Business Communication, Human Resource Development, OD & Change Management and International HRM notes, MCQ practice sets and video lectures."
         path="/mba-bba"
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Course",
           name: "MBA / BBA HR & Management Studies Hub",
-          description: "Free notes, MCQ practice and video lectures across seven core HR & Management subjects for MBA, BBA, PGDM and B.Com students.",
+          description: "Free notes, MCQ practice and video lectures across eight core HR & Management subjects for MBA, BBA, PGDM and B.Com students.",
           provider: { "@type": "EducationalOrganization", name: "Karn HR Academy", url: "https://karnhracademy.com" },
           isAccessibleForFree: true,
           inLanguage: "en",
@@ -138,8 +138,8 @@ const MBABBAPage = () => {
               MBA / BBA Management Studies Hub
             </h1>
             <p className="mb-6 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Seven core HR &amp; Management subjects — from Principles of Management in your first semester to
-              OD &amp; Change Management and International HRM in specialisation — with study notes, topic-wise
+              Eight core HR &amp; Management subjects — from Principles of Management in your first semester to
+              Human Resource Development, OD &amp; Change Management and International HRM in specialisation — with study notes, topic-wise
               MCQ practice and video lectures, all free.
             </p>
 

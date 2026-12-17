@@ -94,8 +94,8 @@ const SubjectHubPage = ({ subject }: { subject: string }) => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title={`${title} — Notes, MCQs & Video Lectures for ${meta.exams.join(", ")}`}
-        description={`Free ${title} study hub: ${hub.topics.length} topics with structured notes, MCQ practice sets and video lectures for ${meta.exams.join(", ")} students. ${discipline.description}.`}
+        title={hub.seoTitle ?? `${title} — Notes, MCQs & Video Lectures for ${meta.exams.join(", ")}`}
+        description={hub.seoDescription ?? `Free ${title} study hub: ${hub.topics.length} topics with structured notes, MCQ practice sets and video lectures for ${meta.exams.join(", ")} students. ${discipline.description}.`}
         path={path}
         jsonLd={{
           "@context": "https://schema.org",
@@ -180,6 +180,30 @@ const SubjectHubPage = ({ subject }: { subject: string }) => {
           </div>
         </section>
 
+        {/* ── About (indexable subject copy, where a hub provides it) ──── */}
+        {(hub.about?.length || hub.audience?.length) ? (
+          <section className="border-b border-border bg-white py-10" aria-labelledby="about-heading">
+            <div className="mx-auto grid max-w-6xl gap-8 px-6 lg:grid-cols-[1fr_320px]">
+              {hub.about?.length ? (
+                <div>
+                  <h2 id="about-heading" className="mb-3 text-lg font-bold text-foreground">About {title}</h2>
+                  <div className="space-y-3 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+                    {hub.about.map((p, i) => <p key={i}>{p}</p>)}
+                  </div>
+                </div>
+              ) : <div />}
+              {hub.audience?.length ? (
+                <div className="rounded-xl border border-border bg-slate-50 p-5">
+                  <h2 className="mb-2 text-sm font-bold text-foreground">Who it's for</h2>
+                  <ul className="list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">
+                    {hub.audience.map(a => <li key={a}>{a}</li>)}
+                  </ul>
+                </div>
+              ) : null}
+            </div>
+          </section>
+        ) : null}
+
         {loading ? (
           <div className="mx-auto max-w-6xl px-6 py-16 text-center text-sm text-muted-foreground">Loading…</div>
         ) : failed ? (
@@ -262,7 +286,7 @@ const SubjectHubPage = ({ subject }: { subject: string }) => {
               ) : (
                 <>
                   <h2 className="text-lg font-bold text-foreground">Studying more than one subject?</h2>
-                  <p className="text-sm text-muted-foreground">See which subject lands in which semester, and browse all ten.</p>
+                  <p className="text-sm text-muted-foreground">See which subject lands in which semester, and browse them all.</p>
                 </>
               )}
             </div>

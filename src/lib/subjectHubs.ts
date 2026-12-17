@@ -7,6 +7,7 @@ import { bcTopics } from "@/components/BusinessCommunicationSection";
 import { odcmTopics } from "@/components/OrgDevChangeMgmtSection";
 import { ghrTopics } from "@/components/GlobalHRPracticesSection";
 import { microTopics, MICRO_UNITS, type MicroUnit } from "@/lib/microEconomicsTopics";
+import { hrdTopics, HRD_UNITS, HRD_HUB } from "@/lib/hrdTopics";
 
 // One hub per topic-based subject (unit-based subjects — Labour Welfare and
 // the two Economics tracks — have their own dedicated hub pages). Topic
@@ -23,6 +24,14 @@ export type SubjectHub = {
   standalone?: boolean;
   // When set, the hub shows its topics grouped under these unit headings.
   units?: MicroUnit[];
+  // Search-tuned overrides for the hub's <title> and meta description; the
+  // generic "<Subject> — Notes, MCQs & Video Lectures" pattern is used when
+  // unset. Keep seoTitle to 41 characters (SEO.tsx appends the site name).
+  seoTitle?: string;
+  seoDescription?: string;
+  // Indexable "about this subject" copy, shown below the topic grid.
+  about?: string[];
+  audience?: string[];
 };
 
 export const SUBJECT_HUBS: Record<string, SubjectHub> = {
@@ -67,6 +76,17 @@ export const SUBJECT_HUBS: Record<string, SubjectHub> = {
     strap: "MBA HR specialisation · UGC NET/JRF",
     intro: "Managing people across borders — international staffing, expatriate management, cross-cultural management, global compensation and HR practices in multinational companies.",
     topics: ghrTopics,
+  },
+  hrd: {
+    subject: "hrd", prefix: "hrd",
+    strap: HRD_HUB.strap,
+    intro: HRD_HUB.intro,
+    topics: hrdTopics,
+    units: HRD_UNITS,
+    seoTitle: HRD_HUB.seoTitle,
+    seoDescription: HRD_HUB.seoDescription,
+    about: HRD_HUB.about,
+    audience: HRD_HUB.audience,
   },
   "micro-eco": {
     subject: "micro-eco", prefix: "micro-economics",

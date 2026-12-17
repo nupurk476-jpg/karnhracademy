@@ -12,7 +12,8 @@ import { useDownloadGate } from "@/hooks/use-download-gate";
 import { getSignedFileUrl, isPdfFile } from "@/lib/signedFileUrl";
 import { EmptyState, NoteRow, QuizCard, PYQCard } from "@/components/LabourWelfareShared";
 import { getUnitByNumber, getUnitForTopicSlug, unitRoman } from "@/lib/labourWelfareUnits";
-import { ArrowLeft, ArrowRight, FileText, HelpCircle, ScrollText, PlayCircle } from "lucide-react";
+import { hrdTopicsForLWTopics } from "@/lib/hrdTopics";
+import { ArrowLeft, ArrowRight, FileText, HelpCircle, ScrollText, PlayCircle, BookOpen, ChevronRight } from "lucide-react";
 
 const LabourWelfareUnitPage = () => {
   // Route param is the whole segment ("unit-2") — parse the number out; any
@@ -127,6 +128,26 @@ const LabourWelfareUnitPage = () => {
                 <span key={t.slug} className="rounded-full border border-border bg-slate-50 px-2.5 py-1 text-xs text-muted-foreground">{t.label}</span>
               ))}
             </div>
+
+            {/* Deep-dive pages from the HRD section that cover this unit's topics. */}
+            {(() => {
+              const deepDives = hrdTopicsForLWTopics(unit.topics.map(t => t.slug));
+              if (deepDives.length === 0) return null;
+              return (
+                <div className="mt-6 rounded-xl border border-border bg-slate-50 p-4">
+                  <p className="mb-2.5 flex items-center gap-1.5 text-sm font-bold text-foreground">
+                    <BookOpen className="h-4 w-4 text-accent-deep" /> Detailed HRD notes for this unit
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {deepDives.map(t => (
+                      <Link key={t.slug} to={`/hrd/${t.slug}`} className="inline-flex items-center gap-1 rounded-full border border-border bg-white px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-accent hover:text-accent-deep">
+                        {t.label} <ChevronRight className="h-3.5 w-3.5" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })()}
           </div>
         </section>
 

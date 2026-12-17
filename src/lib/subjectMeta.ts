@@ -16,6 +16,7 @@ const META: Record<string, SubjectMeta> = {
   bc:        { exams: ["MBA", "BBA", "B.Com"],   hub: "/bc",   code: "BC" },
   odcm:      { exams: ["MBA", "UGC NET"],        hub: "/odcm", code: "OD" },
   ghr:       { exams: ["MBA", "UGC NET"],        hub: "/ghr",  code: "IHRM" },
+  hrd:       { exams: ["MBA", "BBA", "UGC NET"], hub: "/hrd",  code: "HRD", units: 4 },
   "mba-eco": { exams: ["MBA", "PGDM"],           hub: "/mba-economics",      code: "ECO", units: 6 },
   "bba-eco": { exams: ["BBA", "B.Com"],          hub: "/bba-economics",      code: "ECO", units: 5 },
   "micro-eco": { exams: ["BA", "B.Com"],  hub: "/micro-economics",    code: "MICRO", units: 5 },
