@@ -1,0 +1,485 @@
+{
+  "_comment": "Single source for the HRD section (/hrd). Read by src/lib/hrdTopics.ts (the site) and scripts/generate-og-previews.mjs (prerendered pages for search engines and link previews). See src/lib/hrdTopics.ts for how to add notes and topics. 'icon' is a lucide-react icon name registered in hrdTopics.ts.",
+  "hub": {
+    "path": "/hrd",
+    "label": "Human Resource Development",
+    "strap": "MBA · BBA · UGC NET/JRF · HR Professionals",
+    "intro": "How organisations build the capability of their people — HRD approaches and models, the problems of HRD in India, attrition, moonlighting, knowledge management, human resource accounting and HRD audit. Exam-ready notes with Indian case studies, formulas and previous-pattern questions.",
+    "seoTitle": "HRD Notes for MBA, BBA & UGC NET",
+    "seoDescription": "Free Human Resource Development (HRD) notes for MBA, BBA, UGC NET and HR professionals: HRD models, attrition, knowledge management, HRA and HRD audit.",
+    "about": [
+      "Human Resource Development (HRD) is the part of HR concerned with developing people's competencies, careers and the culture they work in, so that individuals and the organisation grow together. It is a core paper in the HR specialisation of MBA and PGDM programmes, appears in BBA and B.Com HRM syllabi, and forms Unit III of the UGC NET/JRF Labour Welfare & HRM paper.",
+      "Each topic here has detailed, structured notes written by Karn HR Academy: concepts and definitions, frameworks and models, recent Indian data, company case studies, a critical evaluation, a summary, and short- and long-answer examination questions. Multi-part topics such as Human Resource Accounting and HRD Audit are kept together on one page, in order."
+    ],
+    "audience": [
+      "MBA / PGDM students (HR specialisation) and BBA / B.Com students",
+      "UGC NET/JRF Labour Welfare & HRM aspirants — Unit III: HRD",
+      "HR professionals, L&D and HR business partners looking for a structured refresher"
+    ]
+  },
+  "units": [
+    {
+      "number": 1,
+      "title": "Foundations of HRD",
+      "topics": [
+        {
+          "label": "HRD Approaches and Models",
+          "slug": "hrd-approaches-and-models",
+          "desc": "Seven HRD approaches and eight HRD models — Pareek & Rao, T.V. Rao, Nadler, McLagan, Swanson, PCMM and Kirkpatrick — compared, with cases",
+          "seoTitle": "HRD Approaches and Models: Notes PDF",
+          "metaDescription": "HRD approaches and models notes: Pareek & Rao's Integrated Systems, HRD Score Card, PCMM, Nadler, T.V. Rao and Kirkpatrick, with TCS, L&T and Wipro cases.",
+          "keywords": [
+            "HRD approaches",
+            "HRD models",
+            "T.V. Rao model of HRD",
+            "Nadler model",
+            "PCMM",
+            "HRD score card",
+            "Kirkpatrick model"
+          ],
+          "overview": [
+            "An HRD approach is a perspective on how to develop people; an HRD model is a structure that shows how the parts of HRD fit together. These notes take you through seven approaches — Human Capital (Schultz and Becker), the Integrated HRD Systems Approach of Udai Pareek and T.V. Rao, Ulrich and Lake's Strategic HR Framework, Yeung and Berman's Integrative Framework, Human Capital Appraisal, the HRD Score Card and the People Capability Maturity Model (PCMM).",
+            "They then cover eight HRD models — Nadler, McLagan, T.V. Rao, the four-phase HRD process, Swanson's three-legged stool, Mankin, Strategic HRD and Kirkpatrick's four levels — and compare them side by side. Applied cases from TCS, L&T and Wipro show how one event looks through different lenses, how an approach became a department, and how a maturity model works in practice."
+          ],
+          "syllabus": [
+            {
+              "heading": "What the note covers",
+              "items": [
+                "Concept and context: approach vs model",
+                "Seven HRD approaches, with the numbers to remember (6 sub-systems, 3 paths, 5 × 5 matrix, 5 PCMM levels)",
+                "Eight HRD models: Nadler, McLagan, T.V. Rao, HRD process, Swanson, Mankin, Strategic HRD, Kirkpatrick",
+                "Comparative analysis of approaches and models",
+                "Applied case studies: TCS, L&T, Wipro",
+                "Critical evaluation, summary, and 5- and 10–15-mark exam questions"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is the difference between an HRD approach and an HRD model?",
+              "a": "An approach is a perspective or philosophy on how people should be developed (for example, treating people as human capital). A model is a structure that shows the parts of HRD and how they connect (for example, Nadler's training–education–development model or T.V. Rao's model of HRD mechanisms, processes and outcomes)."
+            },
+            {
+              "q": "What are the five maturity levels of PCMM?",
+              "a": "The People Capability Maturity Model (Bill Curtis and colleagues, 1995) has five levels: Initial, Managed, Defined, Predictable and Optimising. Each level adds workforce practices, moving from ad hoc practices to continuous, data-driven improvement."
+            },
+            {
+              "q": "What are the four dimensions of the HRD Score Card?",
+              "a": "T.V. Rao's HRD Score Card grades an organisation on four dimensions: HRD systems maturity, competencies, culture, and business linkages."
+            },
+            {
+              "q": "What are the four levels of Kirkpatrick's model?",
+              "a": "Kirkpatrick evaluates training at four levels: reaction, learning, behaviour and results."
+            }
+          ],
+          "lwTopics": [
+            "u3-hrd-concepts-assumptions-values",
+            "u3-hrd-mechanisms-and-interventions"
+          ],
+          "icon": "Network"
+        },
+        {
+          "label": "Problems of HRD in India and Coping Mechanisms",
+          "slug": "problems-of-hrd-in-india",
+          "desc": "Organisational and societal problems of HRD in India, and coping mechanisms at organisation and national level — with L&T, Infosys and PMKVY cases",
+          "seoTitle": "Problems of HRD in India & Solutions",
+          "metaDescription": "Problems of HRD in India: organisational and societal problems, coping mechanisms at company and national level, and L&T, Infosys and PMKVY case studies.",
+          "keywords": [
+            "problems of HRD in India",
+            "HRD problems and solutions",
+            "coping mechanisms HRD",
+            "PMKVY",
+            "HRD in India notes"
+          ],
+          "overview": [
+            "Why does HRD so often fail to deliver in Indian organisations? These notes split the problems into four organisational problems — the belief that training automatically improves performance, the indifference of line managers, HRD treated as a cost with only verbal support, and untrained staff posted to the HRD department — and seven general (societal) problems, from poverty, education and health to inequality and resistance to change.",
+            "They then set out coping mechanisms at two levels: inside the organisation (an integrated HRD system, line ownership, an investment view of HRD, professional HRD staff, rewards and career paths) and at national level (poverty reduction, education and health, skilling, inclusion and readiness for change). Recent data and three cases — L&T (1974–77), the Infosys Mysuru trainees (2025) and PMKVY (2015–22) — test the conventional view."
+          ],
+          "syllabus": [
+            {
+              "heading": "What the note covers",
+              "items": [
+                "Concept, context and an analytical framework",
+                "Four organisational problems of HRD",
+                "Seven general (societal) problems, checked against data",
+                "Coping mechanisms at organisation level",
+                "Coping mechanisms at national level",
+                "Cases: Larsen & Toubro, Infosys Mysuru trainees, PMKVY",
+                "Critical evaluation, summary and exam questions"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What are the main organisational problems of HRD in India?",
+              "a": "Four problems recur: the false belief that training automatically improves performance, the indifference of line managers, HRD being treated as a cost with only verbal support, and untrained staff being posted to the HRD department."
+            },
+            {
+              "q": "What are the general (societal) problems of HRD in India?",
+              "a": "Poverty, poor education and health, population pressure, discrimination, the institutional and social environment, inequality, and resistance to change."
+            },
+            {
+              "q": "How can organisations overcome HRD problems?",
+              "a": "By building an integrated HRD system, making line managers own HRD, treating HRD spending as an investment, staffing the HRD function with trained professionals, and linking development to rewards and career paths."
+            },
+            {
+              "q": "Why should HRD expenditure be treated as an investment?",
+              "a": "Because the returns from developing people — higher capability, productivity and retention — accrue over several years, like the returns from any other capital expenditure. Treating it as a cost biases managers against spending on people."
+            }
+          ],
+          "lwTopics": [
+            "u3-hrd-concepts-assumptions-values",
+            "u3-hrd-culture-and-climate"
+          ],
+          "icon": "AlertTriangle"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Managing Workforce Challenges",
+      "topics": [
+        {
+          "label": "Employee Attrition",
+          "slug": "employee-attrition",
+          "desc": "Meaning, types and measurement of attrition, its causes and costs, industry trends in India, and ten retention measures — with the OfficeTiger case",
+          "seoTitle": "Employee Attrition: Causes & Retention",
+          "metaDescription": "Employee attrition notes: types, attrition rate formula with a solved example, causes, cost, trends in Indian IT, BPO and banks, and retention strategies.",
+          "keywords": [
+            "employee attrition",
+            "attrition rate formula",
+            "causes of attrition",
+            "employee retention strategies",
+            "attrition in India",
+            "attrition vs turnover"
+          ],
+          "overview": [
+            "Attrition is the natural reduction of the workforce through resignation, retirement, sickness or death. These notes define it, separate it from turnover and retention, and classify it — voluntary and involuntary, functional and dysfunctional, avoidable and unavoidable, regretted and non-regretted — before showing how to calculate the attrition rate, with a solved numerical.",
+            "They explain why people leave (demand for experienced people outrunning supply, plus push, pull and personal factors) through the classic turnover theories — March and Simon, Herzberg, Adams, Mobley, Meyer and Allen, Lee and Mitchell and job embeddedness. You also get the cost of attrition, India's latest figures across IT, BPO, banking and pharma, ten retention measures, and the OfficeTiger, IT-cycle and private-bank cases."
+          ],
+          "syllabus": [
+            {
+              "heading": "What the note covers",
+              "items": [
+                "Concept: attrition, turnover, retention and separation",
+                "Measuring attrition — formula and solved example",
+                "Reasons for attrition and the main turnover theories",
+                "Impact and cost of attrition",
+                "Current scenario in India and attrition by industry",
+                "Battling attrition: ten retention measures",
+                "Cases: OfficeTiger, the IT cycle 2021–2026, private banks and the RBI",
+                "Critical evaluation, summary and exam questions"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is employee attrition?",
+              "a": "Employee attrition is the natural reduction of an organisation's workforce through resignation, retirement, sickness or death. In Indian industry and company reports, attrition and turnover are often used interchangeably, though strictly turnover refers to exits that are replaced."
+            },
+            {
+              "q": "How is the attrition rate calculated?",
+              "a": "Attrition rate = number of exits ÷ average headcount × 100. For example, with an opening headcount of 400, a closing headcount of 440 and 63 exits, average headcount is (400 + 440) ÷ 2 = 420, so attrition = 63 ÷ 420 × 100 = 15%."
+            },
+            {
+              "q": "What is the difference between functional and dysfunctional attrition?",
+              "a": "Functional attrition is the exit of poor performers and poor fits, which can benefit the organisation by opening promotion channels and bringing in new skills. Dysfunctional attrition is the loss of high performers or hard-to-replace talent, which hurts it."
+            },
+            {
+              "q": "How can companies reduce employee attrition?",
+              "a": "Common measures include a strong work culture, employer branding, a sense of belonging, performance incentives, job enrichment, ESOPs and involving employees' families. A comprehensive approach combines conditional job security with performance-linked pay."
+            }
+          ],
+          "lwTopics": [],
+          "icon": "UserMinus"
+        },
+        {
+          "label": "Moonlighting by Employees",
+          "slug": "moonlighting-by-employees",
+          "desc": "Meaning, causes and five degrees of moonlighting, its effects on HRM, the legal position in India, and the Swiggy, Wipro and Infosys cases",
+          "seoTitle": "Moonlighting by Employees: Notes & Law",
+          "metaDescription": "Moonlighting by employees: meaning, causes, five degrees, effects on HRM, legal position in India (Factories Act s.60), and Wipro, Infosys, Swiggy cases.",
+          "keywords": [
+            "moonlighting by employees",
+            "moonlighting meaning",
+            "degrees of moonlighting",
+            "moonlighting in India law",
+            "dual employment",
+            "Wipro moonlighting"
+          ],
+          "overview": [
+            "Moonlighting — also called double jobbing — is taking up another part-time job, business or industrial unit alongside one's main job. These notes trace its root cause (employees feeling that wages, allowances and benefits are inadequate) and explain the five degrees of moonlighting: blue, quarter, half, three-quarter and full, where the original job is kept only as a shock absorber.",
+            "They then examine its effects on selection, HRD, wage demands, superior–subordinate relations, discipline, motivation and participation; the legal position in India (no general ban, but Section 60 of the Factories Act, standing orders, state Shops and Establishments Acts and the employment contract); and how to manage it. The 2022 cases of Swiggy, Wipro and Infosys show three very different company responses."
+          ],
+          "syllabus": [
+            {
+              "heading": "What the note covers",
+              "items": [
+                "Concept and meaning of moonlighting",
+                "Causes of moonlighting",
+                "Five degrees of moonlighting",
+                "Effects of moonlighting on HRM",
+                "Current scenario and the legal position in India",
+                "Managing moonlighting: prohibit, permit with approval, or encourage",
+                "Cases: Swiggy, Wipro, Infosys",
+                "Critical evaluation, summary and exam questions"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is moonlighting by employees?",
+              "a": "Moonlighting is when an employee takes up another part-time job, business or industrial unit at the same time as their original job. It is also called double jobbing."
+            },
+            {
+              "q": "What are the five degrees of moonlighting?",
+              "a": "Blue moonlighting (wants a second job but cannot get one), quarter moonlighting (part-time work for basic family needs), half moonlighting (about half the time, for comfort and luxury), three-quarter moonlighting (about 75% of the time, often in an own business) and full moonlighting (most time in an own enterprise, with the job kept as a shock absorber)."
+            },
+            {
+              "q": "Is moonlighting legal in India?",
+              "a": "There is no general law prohibiting moonlighting in India. It is regulated by Section 60 of the Factories Act, 1948 (which restricts double employment of adult factory workers), certified standing orders, state Shops and Establishments Acts and the employee's contract of employment."
+            },
+            {
+              "q": "How should HR manage moonlighting?",
+              "a": "Organisations choose between prohibiting it, permitting it with approval, or encouraging it. A practical test of acceptable moonlighting is disclosure, no conflict of interest and no harm to performance on the main job."
+            }
+          ],
+          "lwTopics": [],
+          "icon": "Moon"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Knowledge and Learning",
+      "topics": [
+        {
+          "label": "Knowledge Management",
+          "slug": "knowledge-management",
+          "desc": "Meaning, process and SECI model of knowledge management, knowledge workers, HR strategies for the knowledge economy — with Infosys, Tata Steel and McKinsey cases",
+          "seoTitle": "Knowledge Management Notes: SECI & Cases",
+          "metaDescription": "Knowledge management notes: tacit vs explicit knowledge, KM process, SECI model, knowledge workers, HR's role, and Infosys, Tata Steel, McKinsey cases.",
+          "keywords": [
+            "knowledge management",
+            "SECI model",
+            "tacit and explicit knowledge",
+            "knowledge workers",
+            "knowledge management process",
+            "knowledge value chain"
+          ],
+          "overview": [
+            "Knowledge management (KM) is the process of collecting data, converting it into information, weeding out what is inessential, and storing what is required so it can be retrieved and used. It combines the processing capacity of information technology with the creative capacity of people. These notes build from data, information, knowledge and wisdom to the difference between explicit and tacit knowledge, and from the information value chain to the knowledge value chain.",
+            "You then get the seven-stage KM process, the SECI model (socialisation, externalisation, combination, internalisation), codification and personalisation strategies, the characteristics of knowledge workers, emergent HR strategies for the knowledge economy, the link between technology and KM, and five skills for the knowledge economy. Cases from Infosys, Tata Steel, McKinsey (Lilli) and Xerox Eureka show KM at work."
+          ],
+          "syllabus": [
+            {
+              "heading": "What the note covers",
+              "items": [
+                "Concept and meaning: data, information, knowledge, wisdom; tacit and explicit knowledge",
+                "From the information value chain to the knowledge value chain",
+                "KM process and models, including SECI",
+                "Knowledge workers",
+                "Knowledge economy and emergent HR strategies",
+                "Technology and knowledge management",
+                "Skills for the knowledge economy and the role of HR",
+                "Benefits, barriers and solutions; cases: Infosys, Tata Steel, McKinsey",
+                "Critical evaluation, summary and exam questions"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is knowledge management?",
+              "a": "Knowledge management is the process of collecting data, converting it into information, weeding out the inessential, and storing what is required for retrieval and use. It combines the processing capacity of IT with the creative capacity of people."
+            },
+            {
+              "q": "What is the difference between tacit and explicit knowledge?",
+              "a": "Explicit knowledge can be written down, codified and shared through documents and databases. Tacit knowledge sits in people's heads — experience, judgement and know-how — and is shared mainly through interaction, which makes it harder to manage."
+            },
+            {
+              "q": "What is the SECI model of knowledge management?",
+              "a": "The SECI model describes how knowledge is created through four conversions: Socialisation (tacit to tacit), Externalisation (tacit to explicit), Combination (explicit to explicit) and Internalisation (explicit to tacit)."
+            },
+            {
+              "q": "What are the steps in the knowledge management process?",
+              "a": "Identify, create, capture, store, share, apply and renew knowledge."
+            }
+          ],
+          "lwTopics": [
+            "u3-knowledge-management"
+          ],
+          "icon": "Brain"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Measuring and Evaluating HRD",
+      "topics": [
+        {
+          "label": "Human Resource Accounting (HRA)",
+          "slug": "human-resource-accounting",
+          "desc": "Meaning, need and evolution of HRA, valuation methods and models (Lev & Schwartz, Flamholtz, Jaggi & Lau), and HRA in India — complete notes in three parts",
+          "seoTitle": "Human Resource Accounting (HRA) Notes",
+          "metaDescription": "Human resource accounting notes in 3 parts: meaning and need, valuation methods, Lev & Schwartz and Flamholtz models with formulas, and HRA in India.",
+          "keywords": [
+            "human resource accounting",
+            "HRA methods",
+            "Lev and Schwartz model",
+            "Flamholtz model",
+            "HRA in India",
+            "valuation of human resources"
+          ],
+          "overview": [
+            "Human resource accounting (HRA) is the process of identifying and measuring data about human resources and communicating it to interested parties. This complete set of notes comes in three parts. Part 1 explains the meaning, two components and two branches of HRA, its evolution from Hermanson, Likert and Flamholtz to R.G. Barry Corporation, the objections to treating people as assets, and why current accounting practice — charging all human resource costs to revenue — distorts profit and net worth.",
+            "Part 2 covers the eight valuation methods, from historical, replacement and opportunity cost to the value-based Lev and Schwartz, Flamholtz and Jaggi–Lau models, with formulas and practice problems. Part 3 covers the benefits, limitations and uses of HRA, its legal and accounting position in India (Ind AS 38), company practice from BHEL, SAIL, MMTC, ONGC and Infosys, and human capital disclosure today under BRSR and ISO 30414."
+          ],
+          "syllabus": [
+            {
+              "heading": "Part 1 — Meaning, evolution and need",
+              "items": [
+                "Meaning and definitions; evolution of HRA",
+                "Objections to treating people as assets",
+                "Need for HRA; current accounting practice and its consequences",
+                "Aims, objectives and assumptions of HRA"
+              ]
+            },
+            {
+              "heading": "Part 2 — Methods and models of valuation",
+              "items": [
+                "Cost-based methods: historical, replacement, standard, current purchasing power, opportunity cost",
+                "Value-based methods; Lev and Schwartz, Flamholtz, Jaggi and Lau models",
+                "Comparison and choice of method; formulas and practice problems with answers"
+              ]
+            },
+            {
+              "heading": "Part 3 — Benefits, limitations and HRA in India",
+              "items": [
+                "Benefits, limitations and uses of HRA in management decisions",
+                "Legal and accounting position in India; company practices (BHEL, MMTC, Infosys)",
+                "Human capital disclosure today: BRSR and ISO 30414; case studies"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is human resource accounting?",
+              "a": "Human resource accounting is the process of identifying and measuring data about human resources and communicating this information to interested parties. It has two components — measurement and valuation of human resources, and communication of that information to management and external users."
+            },
+            {
+              "q": "What is the Lev and Schwartz model of HRA?",
+              "a": "The Lev and Schwartz model (1971) values an employee as the present value of their future earnings up to retirement, discounted at a chosen rate. Its main assumption is that the employee stays with the organisation until retirement. It is the model most Indian companies used, including BHEL and MMTC."
+            },
+            {
+              "q": "Which company first adopted HRA in India?",
+              "a": "Bharat Heavy Electricals Limited (BHEL) pioneered human resource accounting in India in 1973–74, followed by SAIL, MMTC, ONGC, SPIC, Neyveli Lignite and Infosys. Nearly all used the Lev and Schwartz model."
+            },
+            {
+              "q": "Why are employees not shown as assets in the balance sheet?",
+              "a": "Ind AS 38 does not permit a skilled workforce to be recognised as an intangible asset, because the company usually has insufficient control over the expected future benefits — staff can leave at any time. Today, workforce information is disclosed instead through BRSR and ISO 30414 measures."
+            }
+          ],
+          "lwTopics": [
+            "u3-hr-accounting-and-audit"
+          ],
+          "icon": "Calculator"
+        },
+        {
+          "label": "HRD Audit",
+          "slug": "hrd-audit",
+          "desc": "Concept, characteristics and need of HRD audit, audit methodology, the HRD scorecard and the audit report — complete notes in two parts",
+          "seoTitle": "HRD Audit: Methods & HRD Scorecard",
+          "metaDescription": "HRD audit notes in 2 parts: concept and need, HRD audit vs HR audit, methods (interviews, workshop, questionnaire), HRD scorecard, report, limitations.",
+          "keywords": [
+            "HRD audit",
+            "HRD audit methodology",
+            "HRD scorecard",
+            "HRD audit vs HR audit",
+            "T.V. Rao HRD audit"
+          ],
+          "overview": [
+            "HRD audit is a comprehensive evaluation of a company's current HRD strategies, structure, systems, styles and skills in the context of its short- and long-term business plans. Part 1 explains the concept, its central idea of alignment between the HR function and the business, its three characteristics (comprehensive, linked with other systems, business-driven), the six questions an audit starts with, the seven reasons companies want one, and how it differs from HR audit and human resource accounting.",
+            "Part 2 covers the role of HRD audit in business improvement and its full methodology — individual and group interviews, workshops, questionnaires, observation, and analysis of secondary data, records and manuals — followed by the HRD scorecard (systems maturity, competencies, culture and business linkages), the audit report, its limitations and conditions for success, an illustrative case and HRD audit today."
+          ],
+          "syllabus": [
+            {
+              "heading": "Part 1 — Concept and need",
+              "items": [
+                "Introduction, background, concept and definition of HRD audit",
+                "Comprehensive, linked with other systems, and business-driven",
+                "Why companies want an HRD audit; HRD audit vs HR audit vs HRA",
+                "Illustrations and present-day relevance"
+              ]
+            },
+            {
+              "heading": "Part 2 — Methodology, scorecard and report",
+              "items": [
+                "Role of HRD audit in business improvement; the audit process",
+                "Methods: individual and group interviews, workshop, questionnaire, observation, secondary data and records",
+                "HRD scorecard and the audit report; limitations and conditions for success",
+                "Illustrative case and HRD audit in the current scenario"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is HRD audit?",
+              "a": "HRD audit is a comprehensive evaluation of the current HRD strategies, structure, systems, styles and skills of a company in the context of its short- and long-term business plans. It assesses current HRD activities to identify future HRD needs."
+            },
+            {
+              "q": "What is the difference between HRD audit and HR audit?",
+              "a": "HRD audit focuses on development — competencies, culture and their alignment with business plans — and asks whether HRD is building what the future business needs. HR audit covers all HR policies, practices, records and legal compliance, and asks whether HR practices are sound, consistent and compliant."
+            },
+            {
+              "q": "What are the four dimensions of the HRD scorecard?",
+              "a": "HRD systems maturity, competencies, culture, and business linkages. Each is given a letter grade in the HRD audit report."
+            },
+            {
+              "q": "What methods are used in an HRD audit?",
+              "a": "Individual interviews, group interviews (four to eight people of similar level), workshops (30 to 300 participants doing SWOT analysis in small groups), questionnaires, observation, analysis of secondary data, and review of reports, records and manuals. Findings are cross-checked across methods (triangulation)."
+            }
+          ],
+          "lwTopics": [
+            "u3-hr-accounting-and-audit"
+          ],
+          "icon": "ClipboardCheck"
+        }
+      ]
+    }
+  ]
+}

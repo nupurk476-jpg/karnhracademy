@@ -424,10 +424,10 @@ const LW_HUB_CONTENT = LW_UNITS_DATA
 // LW_UNIT_TITLES above.
 const MBA_BBA_CONTENT = contentWrap(`
   <h1>MBA / BBA Management Studies Hub</h1>
-  <p>Free semester-wise study resources for MBA, BBA, PGDM and B.Com students — seven core HR &amp; Management subjects with study notes, topic-wise MCQ practice and video lectures.</p>
+  <p>Free semester-wise study resources for MBA, BBA, PGDM and B.Com students — eight core HR &amp; Management subjects with study notes, topic-wise MCQ practice and video lectures.</p>
   <h2>Which subject in which semester?</h2>
   <p><strong>BBA / B.Com:</strong> Sem 1–2 — Principles of Management, Business Communication · Sem 3–4 — Organisational Behaviour, Human Resource Management · Sem 5–6 — Strategic Management, OD &amp; Change Management (elective).</p>
-  <p><strong>MBA / PGDM:</strong> Sem 1 — Principles of Management, Organisational Behaviour, Business Communication · Sem 2 — Human Resource Management, Strategic Management · Sem 3–4 (HR specialisation) — OD &amp; Change Management, International HRM Practices.</p>
+  <p><strong>MBA / PGDM:</strong> Sem 1 — Principles of Management, Organisational Behaviour, Business Communication · Sem 2 — Human Resource Management, Strategic Management · Sem 3–4 (HR specialisation) — Human Resource Development, OD &amp; Change Management, International HRM Practices.</p>
   <h2>Subjects covered</h2>
   <ul>
     <li>Human Resource Management — recruitment, compensation, SHRM, HR analytics, labour law</li>
@@ -435,11 +435,96 @@ const MBA_BBA_CONTENT = contentWrap(`
     <li>Strategic Management — SWOT, Porter's five forces, strategy formulation &amp; evaluation</li>
     <li>Principles of Management — planning, organising, directing, controlling, Fayol &amp; Taylor</li>
     <li>Business Communication — written, verbal, cross-cultural &amp; digital business communication</li>
+    <li><a href="/hrd">Human Resource Development</a> — HRD approaches &amp; models, attrition, moonlighting, knowledge management, HR accounting &amp; HRD audit</li>
     <li>OD &amp; Change Management — OD interventions, change models, managing resistance</li>
     <li>International HRM Practices — expatriate management, international staffing, MNCs &amp; diversity</li>
   </ul>
   <p>Browse <a href="/notes">study notes</a>, practice <a href="/quizzes">MCQ sets</a>, or watch <a href="/lectures">video lectures</a>. Preparing for UGC NET instead? Visit the <a href="/ugc-net-labour-welfare">UGC NET/JRF Labour Welfare hub</a>.</p>
 `);
+
+// Human Resource Development (/hrd) — read straight from the same JSON the
+// app renders (src/content/hrd.json), so a crawler's snapshot of the hub and
+// every topic page carries the exact title, description, overview, contents
+// and FAQ a visitor sees. No hand-synced copy to drift.
+function loadHrd() {
+  try {
+    return JSON.parse(readFileSync("src/content/hrd.json", "utf8"));
+  } catch (e) {
+    console.warn(`og-previews: HRD content unavailable — ${e.message}`);
+    return null;
+  }
+}
+const HRD = loadHrd();
+const HRD_ROUTES = HRD ? (() => {
+  const hub = HRD.hub;
+  const lwUnitOf = (slug) => Number(/^u(\d+)-/.exec(slug)?.[1]) || null;
+  const hubRoute = {
+    path: hub.path,
+    title: hub.seoTitle,
+    description: hub.seoDescription,
+    content: contentWrap(`
+      <nav><a href="/">Home</a> › <a href="/mba-bba">MBA / BBA Hub</a> › HRD</nav>
+      <h1>${escapeHtml(hub.label)} (HRD) — Notes for MBA, BBA, UGC NET &amp; HR Professionals</h1>
+      <p>${escapeHtml(hub.intro)}</p>
+      ${HRD.units.map((u) => `
+        <h2>Unit ${ROMAN[u.number - 1]}: ${escapeHtml(u.title)}</h2>
+        <ul>${u.topics.map((t) => `<li><a href="${hub.path}/${t.slug}">${escapeHtml(t.label)}</a> — ${escapeHtml(t.desc)}</li>`).join("")}</ul>
+      `).join("")}
+      <h2>About ${escapeHtml(hub.label)}</h2>
+      ${hub.about.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+      <h2>Who it's for</h2>
+      <ul>${hub.audience.map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>
+    `),
+    jsonLd: [
+      { "@context": "https://schema.org", "@type": "Course", name: `${hub.label} (HRD) Study Hub`, description: hub.seoDescription, provider: { "@type": "EducationalOrganization", name: "Karn HR Academy", url: SITE_URL }, isAccessibleForFree: true, inLanguage: "en", hasCourseInstance: { "@type": "CourseInstance", courseMode: "online" } },
+      breadcrumbLd([{ name: "Home", path: "/" }, { name: "MBA / BBA Hub", path: "/mba-bba" }, { name: "HRD", path: hub.path }]),
+    ],
+  };
+  const topicRoutes = HRD.units.flatMap((u) => u.topics.map((t) => {
+    const path = `${hub.path}/${t.slug}`;
+    const lwUnits = [...new Set((t.lwTopics ?? []).map(lwUnitOf).filter(Boolean))];
+    const siblings = HRD.units.flatMap((x) => x.topics).filter((x) => x.slug !== t.slug);
+    return {
+      path,
+      title: t.seoTitle ?? t.label,
+      description: t.metaDescription ?? t.desc,
+      content: contentWrap(`
+        <nav><a href="/">Home</a> › <a href="${hub.path}">HRD</a> › ${escapeHtml(t.label)}</nav>
+        <h1>${escapeHtml(t.label)}</h1>
+        <p>${escapeHtml(t.desc)}</p>
+        <h2>About ${escapeHtml(t.label)}</h2>
+        ${(t.overview ?? []).map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+        <h2>What's inside the notes</h2>
+        ${(t.syllabus ?? []).map((part) => `<h3>${escapeHtml(part.heading)}</h3><ul>${part.items.map((i) => `<li>${escapeHtml(i)}</li>`).join("")}</ul>`).join("")}
+        <h2>Who these notes are for</h2>
+        <ul>${(t.audience ?? []).map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>
+        ${lwUnits.map((n) => `<p>UGC NET aspirants: see <a href="/ugc-net-labour-welfare/unit-${n}">Unit ${ROMAN[n - 1]}: ${escapeHtml(LW_UNIT_TITLES[n - 1])}</a>.</p>`).join("")}
+        <h2>${escapeHtml(t.label)}: frequently asked questions</h2>
+        ${(t.faqs ?? []).map((f) => `<h3>${escapeHtml(f.q)}</h3><p>${escapeHtml(f.a)}</p>`).join("")}
+        <h2>More HRD topics</h2>
+        <ul>${siblings.map((x) => `<li><a href="${hub.path}/${x.slug}">${escapeHtml(x.label)}</a></li>`).join("")}</ul>
+      `),
+      jsonLd: [
+        { "@context": "https://schema.org", "@type": "LearningResource", name: t.label, description: t.metaDescription ?? t.desc, learningResourceType: "study notes", educationalLevel: "postgraduate", isAccessibleForFree: true, inLanguage: "en", keywords: (t.keywords ?? []).join(", "), about: hub.label, isPartOf: { "@type": "Course", name: `${hub.label} (HRD) Study Hub`, url: `${SITE_URL}${hub.path}` }, provider: { "@type": "EducationalOrganization", name: "Karn HR Academy", url: SITE_URL } },
+        breadcrumbLd([{ name: "Home", path: "/" }, { name: "HRD", path: hub.path }, { name: t.label, path }]),
+        ...((t.faqs ?? []).length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
+      ],
+    };
+  }));
+  return [hubRoute, ...topicRoutes];
+})() : [];
+
+// Link each Labour Welfare unit's snapshot to the HRD pages that cover its
+// topics — the same "Detailed HRD notes for this unit" links the live page shows.
+if (HRD) {
+  for (const route of LW_UNIT_ROUTES) {
+    const n = Number(/unit-(\d+)$/.exec(route.path)?.[1]);
+    const deep = HRD.units.flatMap((u) => u.topics).filter((t) => (t.lwTopics ?? []).some((s) => s.startsWith(`u${n}-`)));
+    if (!route.content || deep.length === 0) continue;
+    const links = `<h2>Detailed HRD notes for this unit</h2><ul>${deep.map((t) => `<li><a href="${HRD.hub.path}/${t.slug}">${escapeHtml(t.label)}</a></li>`).join("")}</ul>`;
+    route.content = route.content.replace("<h2>Study resources</h2>", `${links}<h2>Study resources</h2>`);
+  }
+}
 
 const STATIC_ROUTES = [
   { path: "/hr", title: "Human Resource Management — Notes, MCQs & Video Lectures", description: "Free HRM study hub for MBA, BBA and UGC NET students — recruitment, compensation, performance management, HR analytics and strategic HRM, topic by topic." },
@@ -456,7 +541,8 @@ const STATIC_ROUTES = [
   { path: "/ugc-net-labour-welfare", title: "UGC NET/JRF Labour Welfare — Unit-wise Notes, MCQs & PYQs", description: "UGC NET/JRF Paper II Labour Welfare / Personnel Management / Industrial Relations / Labour & Social Welfare / HRM (Subject Code 55) — unit-wise study notes, MCQs and previous year question papers, organised across Units I–X.", content: LW_HUB_CONTENT, jsonLd: { "@context": "https://schema.org", "@type": "Course", name: "UGC NET/JRF Labour Welfare (Subject Code 55) — Unit-wise Study Hub", description: "Free unit-wise preparation covering all 10 official units of UGC NET/JRF Paper II Labour Welfare / Personnel Management / Industrial Relations / HRM — study notes, MCQs, and previous year question papers.", provider: { "@type": "EducationalOrganization", name: "Karn HR Academy", url: SITE_URL }, isAccessibleForFree: true, inLanguage: "en" } },
   ...LW_UNIT_ROUTES,
   ...HST_ROUTES,
-  { path: "/mba-bba", title: "MBA / BBA HR & Management Studies — Notes, MCQs & Video Lectures", description: "Free semester-wise study resources for MBA, BBA, PGDM and B.Com students — HRM, Organisational Behaviour, Principles of Management, Strategic Management, Business Communication, OD & Change Management and International HRM notes, MCQ practice sets and video lectures.", content: MBA_BBA_CONTENT, jsonLd: { "@context": "https://schema.org", "@type": "Course", name: "MBA / BBA HR & Management Studies Hub", description: "Free notes, MCQ practice and video lectures across seven core HR & Management subjects for MBA, BBA, PGDM and B.Com students.", provider: { "@type": "EducationalOrganization", name: "Karn HR Academy", url: SITE_URL }, isAccessibleForFree: true, inLanguage: "en" } },
+  ...HRD_ROUTES,
+  { path: "/mba-bba", title: "MBA / BBA HR & Management Studies — Notes, MCQs & Video Lectures", description: "Free semester-wise study resources for MBA, BBA, PGDM and B.Com students — HRM, Organisational Behaviour, Principles of Management, Strategic Management, Business Communication, Human Resource Development, OD & Change Management and International HRM notes, MCQ practice sets and video lectures.", content: MBA_BBA_CONTENT, jsonLd: { "@context": "https://schema.org", "@type": "Course", name: "MBA / BBA HR & Management Studies Hub", description: "Free notes, MCQ practice and video lectures across eight core HR & Management subjects for MBA, BBA, PGDM and B.Com students.", provider: { "@type": "EducationalOrganization", name: "Karn HR Academy", url: SITE_URL }, isAccessibleForFree: true, inLanguage: "en" } },
   { path: "/lectures", title: "Video Lectures", description: "Watch HR Management, Organisational Behaviour, Strategic Management and other video lectures for MBA, BBA, and UGC NET/JRF preparation." },
   { path: "/live-lectures", title: "Live Lectures", description: "Join interactive live classes and Q&A sessions on HR & Management topics with Karn HR Academy." },
   { path: "/quizzes", title: "MCQ Quizzes — HR & Management Assessment", description: "Topic-wise MCQ quizzes for MBA, BBA, and UGC NET/JRF HR exam preparation. Instant results, detailed explanations, and progress tracking." },

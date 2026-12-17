@@ -1,10 +1,11 @@
 import {
   BookOpen, Briefcase, Users, Target,
-  MessageSquare, Repeat, Globe, HandHeart, TrendingUp,
+  MessageSquare, Repeat, Globe, HandHeart, TrendingUp, Sprout,
 } from "lucide-react";
 import { LW_TOPICS, resolveLWTopicSlug } from "./labourWelfareUnits";
 import { MBA_ECO_TOPICS, BBA_ECO_TOPICS } from "./economicsUnits";
 import { microTopics } from "./microEconomicsTopics";
+import { hrdTopics } from "./hrdTopics";
 
 export const DISCIPLINES = [
   {
@@ -170,6 +171,18 @@ export const DISCIPLINES = [
       { label: "MNCs & HR Practices",              slug: "mncs-hr-practices" },
       { label: "Global Workforce Diversity",        slug: "global-workforce-diversity" },
     ],
+  },
+  {
+    value: "hrd",
+    label: "Human Resource Development",
+    short: "HRD",
+    icon: Sprout,
+    color: "bg-[#F7F4EF] border-[#E5DCCB] text-[#17181C]",
+    activeColor: "bg-[#17181C] border-[#17181C] text-white",
+    iconBg: "bg-[#F1EBDF]",
+    iconColor: "text-[#B23223]",
+    description: "HRD approaches & models, problems of HRD in India, attrition, moonlighting, knowledge management, HR accounting & HRD audit",
+    topics: hrdTopics.map(({ label, slug }) => ({ label, slug })),
   },
   {
     value: "mba-eco",
