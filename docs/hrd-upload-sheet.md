@@ -1,6 +1,6 @@
 # HRD notes — upload sheet
 
-Upload each PDF in **Admin → Notes**. For every note, fill in:
+Upload each PDF (all 11 below are already uploaded) in **Admin → Notes**. For every note, fill in:
 
 - **Subject:** Human Resource Development
 - **Topic:** the topic named below
@@ -77,6 +77,14 @@ The site adds the watermark when you upload. Keep "Part 1", "Part 2" and so on i
 - **Title:** HRD Audit – Part 2: Methodology, HRD Scorecard and Report
 - **Description:** Role of HRD audit in business improvement, audit methods (interviews, workshop, questionnaire, observation), the HRD scorecard, audit report and limitations.
 - **Tags:** HRD, HRD audit, audit methodology, HRD scorecard, UGC NET, MBA
+
+## Unit V — Quality and Continuous Improvement
+
+### 11. `Techniques_of_TQM_-_Karn_HR_Academy_Notes.pdf`
+- **Topic:** Techniques of Total Quality Management (TQM)
+- **Title:** Techniques of Total Quality Management (TQM) — Tools, Benchmarking & BPR
+- **Description:** TQM principles, PDCA, Kaizen, quality circles, 5S, seven QC tools, Six Sigma, QFD, benchmarking, BPR, TQM in HRM and the quality gurus, with diagrams.
+- **Tags:** HRD, TQM, total quality management, benchmarking, BPR, quality circles, Six Sigma, MBA, UGC NET
 
 ---
 

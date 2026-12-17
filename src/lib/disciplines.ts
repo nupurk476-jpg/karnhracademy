@@ -42,7 +42,7 @@ export const DISCIPLINES = [
     activeColor: "bg-[#17181C] border-[#17181C] text-white",
     iconBg: "bg-[#F1EBDF]",
     iconColor: "text-[#B23223]",
-    description: "HRD approaches & models, problems of HRD in India, attrition, moonlighting, knowledge management, HR accounting & HRD audit",
+    description: "HRD approaches & models, problems of HRD in India, attrition, moonlighting, knowledge management, HR accounting, HRD audit & TQM",
     topics: hrdTopics.map(({ label, slug }) => ({ label, slug })),
   },
   {

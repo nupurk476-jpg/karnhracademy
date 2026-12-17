@@ -4,7 +4,7 @@
     "path": "/hrd",
     "label": "Human Resource Development",
     "strap": "MBA · BBA · UGC NET/JRF · HR Professionals",
-    "intro": "How organisations build the capability of their people — HRD approaches and models, the problems of HRD in India, attrition, moonlighting, knowledge management, human resource accounting and HRD audit. Exam-ready notes with Indian case studies, formulas and previous-pattern questions.",
+    "intro": "How organisations build the capability of their people — HRD approaches and models, the problems of HRD in India, attrition, moonlighting, knowledge management, human resource accounting, HRD audit and the techniques of TQM. Exam-ready notes with Indian case studies, formulas and previous-pattern questions.",
     "seoTitle": "HRD Notes for MBA, BBA & UGC NET",
     "seoDescription": "Free Human Resource Development (HRD) notes for MBA, BBA, UGC NET and HR professionals: HRD models, attrition, knowledge management, HRA and HRD audit.",
     "about": [
@@ -478,6 +478,79 @@
             "u3-hr-accounting-and-audit"
           ],
           "icon": "ClipboardCheck"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Quality and Continuous Improvement",
+      "topics": [
+        {
+          "label": "Techniques of Total Quality Management (TQM)",
+          "slug": "techniques-of-tqm",
+          "desc": "Meaning and principles of TQM, PDCA, Kaizen, quality circles, 5S, the seven QC tools, Six Sigma, benchmarking, BPR, TQM in HRM and the quality gurus",
+          "seoTitle": "Techniques of TQM: Notes with Diagrams",
+          "metaDescription": "Techniques of TQM notes: PDCA, Kaizen, quality circles, 5S, 7 QC tools, Six Sigma, QFD, benchmarking, BPR, TQM in HRM and quality gurus, with diagrams.",
+          "keywords": [
+            "techniques of TQM",
+            "total quality management",
+            "TQM tools",
+            "benchmarking",
+            "business process reengineering",
+            "quality circles",
+            "Six Sigma",
+            "PDCA cycle"
+          ],
+          "overview": [
+            "Total Quality Management (TQM) is an organisation-wide approach in which every employee, process and function works continuously to improve quality, so that customers are satisfied at the lowest overall cost. These notes set out its eight core principles — from customer focus and top management commitment to continuous improvement, fact-based decisions and prevention rather than detection — and then group the techniques that put them into practice.",
+            "You get the people-based techniques (PDCA cycle, Kaizen, quality circles, 5S), the seven basic QC tools (including the fishbone diagram, Pareto chart and control chart), statistical and design techniques (Six Sigma, QFD and the House of Quality, FMEA, poka-yoke), system-level techniques (JIT, TPM, cost of quality, ISO 9001), and benchmarking and business process reengineering in detail. A section on TQM techniques in HRM covers benchmarking HR practices, HR accounting and HR audit, followed by the contributions of Deming, Juran, Crosby, Ishikawa and other quality gurus, seven diagrams and quick-revision tables."
+          ],
+          "syllabus": [
+            {
+              "heading": "What the note covers",
+              "items": [
+                "Meaning and principles of TQM; classification of TQM techniques",
+                "People-based techniques: PDCA cycle, Kaizen, quality circles, 5S",
+                "Seven basic QC tools: fishbone diagram, Pareto chart, control chart and more",
+                "Statistical and design techniques: Six Sigma, QFD (House of Quality), FMEA, poka-yoke",
+                "System-level techniques: JIT, TPM, cost of quality, ISO 9001",
+                "Benchmarking: types and process; business process reengineering (BPR)",
+                "TQM techniques in HRM: benchmarking HR practices, HR accounting, HR audit",
+                "Quality gurus and their contributions; quick revision and likely exam questions"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is Total Quality Management (TQM)?",
+              "a": "TQM is an organisation-wide approach in which every employee, process and function works continuously to improve quality so that customers are satisfied at the lowest overall cost. 'Total' means everyone is involved, including suppliers; 'quality' means meeting or exceeding customer requirements; 'management' means quality is planned, led and controlled by top management."
+            },
+            {
+              "q": "What are the main techniques of TQM?",
+              "a": "They fall into five groups: people-based techniques (PDCA cycle, Kaizen, quality circles, 5S); the seven basic QC tools; statistical and design techniques (Six Sigma, QFD, FMEA, poka-yoke); system-level techniques (JIT, TPM, cost of quality, ISO 9001); and comparison and redesign tools (benchmarking and business process reengineering)."
+            },
+            {
+              "q": "What is the difference between Kaizen and BPR?",
+              "a": "Kaizen is small, continuous, day-to-day improvement by everyone. Business process reengineering (BPR), from Hammer and Champy, is the fundamental rethinking and radical redesign of processes to achieve dramatic improvement."
+            },
+            {
+              "q": "What are the types of benchmarking?",
+              "a": "Internal, competitive, functional and generic benchmarking. Comparing with a direct competitor is competitive benchmarking; comparing processes common across industries is generic benchmarking. Benchmarking was pioneered by Xerox."
+            },
+            {
+              "q": "What are quality circles?",
+              "a": "A quality circle is a small group of 6 to 12 employees who volunteer to meet regularly to identify and solve problems in their own work. Quality circles originated in Japan with Kaoru Ishikawa in 1962."
+            }
+          ],
+          "lwTopics": [
+            "u3-hrd-mechanisms-and-interventions"
+          ],
+          "icon": "Award"
         }
       ]
     }
