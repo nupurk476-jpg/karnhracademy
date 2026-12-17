@@ -486,6 +486,87 @@
       "title": "Quality and Continuous Improvement",
       "topics": [
         {
+          "label": "Total Quality Management (TQM)",
+          "slug": "total-quality-management",
+          "desc": "Evolution, definition and features of TQM, the tenets of Juran, Deming and Crosby, quality circles, quality control, quality audit and SQC — complete notes in three parts",
+          "seoTitle": "Total Quality Management (TQM) Notes",
+          "metaDescription": "TQM notes in 3 parts: features and key concepts, Deming, Juran and Crosby, Garvin's dimensions, quality circles, quality control, quality audit and SQC.",
+          "keywords": [
+            "total quality management",
+            "TQM notes",
+            "quality circles",
+            "Deming 14 points",
+            "Garvin's dimensions of quality",
+            "quality control",
+            "quality audit",
+            "TQM and HRM"
+          ],
+          "overview": [
+            "Total Quality Management (TQM) is, in Collard and Sivyer's definition, a cost-effective system for integrating the continuous quality improvement efforts of people at all levels to deliver products and services that ensure customer satisfaction. Part 1 traces quality management from inspection in the 1920s to TQM, explains its seven features, the tenets of the quality gurus — Juran, Deming's fourteen points and Crosby's zero defects — fourteen key TQM concepts, its benefits, the problems in implementing it, and the role of HRM in its success.",
+            "Part 2 covers the meaning and importance of quality, Garvin's eight dimensions of quality, and quality circles in depth: their origin in Japan under Ishikawa, characteristics and structure, the problem-solving process, benefits, conditions for success and the movement in India from BHEL Hyderabad (1980–81) and QCFI. Part 3 covers quality control — its components, online and off-line types and objectives — quality audit, inspection and statistical quality control, ending with the Sigma Z Company case on why a TQM initiative failed."
+          ],
+          "syllabus": [
+            {
+              "heading": "Part 1 — TQM: concept, gurus and implementation",
+              "items": [
+                "Evolution of quality management; definition and features of TQM",
+                "Tenets of TQM: Juran, Deming (14 points) and Crosby (zero defects)",
+                "Key TQM concepts; need and importance of TQM",
+                "Problems in implementing TQM; TQM and HRM; TQM today"
+              ]
+            },
+            {
+              "heading": "Part 2 — Quality and quality circles",
+              "items": [
+                "Meaning and importance of quality; Garvin's eight dimensions",
+                "Quality circles: origin, definition, characteristics and structure",
+                "Quality circle process and tools; benefits, conditions and limitations",
+                "Quality circles in India and today"
+              ]
+            },
+            {
+              "heading": "Part 3 — Quality control, audit and SQC",
+              "items": [
+                "Quality control: meaning, components, types and objectives",
+                "Quality audit and the need for it; inspection",
+                "Statistical quality control: control charts and acceptance sampling",
+                "Quality control today; case study: Sigma Z Company"
+              ]
+            }
+          ],
+          "audience": [
+            "MBA, PGDM, BBA and B.Com students preparing for HRM and HRD papers",
+            "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit III: HRD",
+            "HR professionals, L&D managers and HR business partners"
+          ],
+          "faqs": [
+            {
+              "q": "What is Total Quality Management?",
+              "a": "TQM is a cost-effective system for integrating the continuous quality improvement efforts of people at all levels of an organisation to deliver products and services that ensure customer satisfaction (Collard and Sivyer). It is organisation-wide, continuous and aimed at the customer."
+            },
+            {
+              "q": "What are Crosby's contributions to quality management?",
+              "a": "Philip Crosby gave the idea of zero defects — doing it right the first time — defined quality as conformance to requirements, stressed prevention rather than inspection, and measured quality by its cost."
+            },
+            {
+              "q": "What is a quality circle?",
+              "a": "A quality circle is a small group of employees from the same work area who meet regularly and voluntarily to identify, analyse and solve work-related problems and implement the solutions (Thomson). Circles usually have four to fifteen members, eight being the norm, and began in Japan in the early 1960s under Kaoru Ishikawa."
+            },
+            {
+              "q": "What are Garvin's eight dimensions of quality?",
+              "a": "Performance, features, reliability, conformance, durability, serviceability, aesthetics and perceived quality."
+            },
+            {
+              "q": "What is the difference between online and off-line quality control?",
+              "a": "Online quality control takes place during the production cycle. Off-line quality control takes place outside the production process — in product design, checks on incoming materials and special process studies."
+            }
+          ],
+          "lwTopics": [
+            "u3-hrd-mechanisms-and-interventions"
+          ],
+          "icon": "BadgeCheck"
+        },
+        {
           "label": "Techniques of Total Quality Management (TQM)",
           "slug": "techniques-of-tqm",
           "desc": "Meaning and principles of TQM, PDCA, Kaizen, quality circles, 5S, the seven QC tools, Six Sigma, benchmarking, BPR, TQM in HRM and the quality gurus",

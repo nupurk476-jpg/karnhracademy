@@ -1,6 +1,6 @@
 # HRD notes — upload sheet
 
-Upload each PDF (all 11 below are already uploaded) in **Admin → Notes**. For every note, fill in:
+Upload each PDF (all 14 below are already uploaded) in **Admin → Notes**. For every note, fill in:
 
 - **Subject:** Human Resource Development
 - **Topic:** the topic named below
@@ -85,6 +85,11 @@ The site adds the watermark when you upload. Keep "Part 1", "Part 2" and so on i
 - **Title:** Techniques of Total Quality Management (TQM) — Tools, Benchmarking & BPR
 - **Description:** TQM principles, PDCA, Kaizen, quality circles, 5S, seven QC tools, Six Sigma, QFD, benchmarking, BPR, TQM in HRM and the quality gurus, with diagrams.
 - **Tags:** HRD, TQM, total quality management, benchmarking, BPR, quality circles, Six Sigma, MBA, UGC NET
+
+### 12–14. `11/12/13_Total_Quality_Management_-_Part_1/2/3.pdf`
+- **Topic:** Total Quality Management (TQM)
+- **Titles:** Total Quality Management – Part 1: Concept, Quality Gurus and Implementation · Part 2: Quality and Quality Circles · Part 3: Quality Control, Audit and SQC
+- **Tags:** HRD, TQM, total quality management, MBA, UGC NET (plus Deming, Juran, Crosby / quality circles, Garvin / quality control, quality audit, SQC)
 
 ---
 
