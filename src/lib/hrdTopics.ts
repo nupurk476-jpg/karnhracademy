@@ -1,5 +1,5 @@
 import {
-  Network, AlertTriangle, UserMinus, Moon, Brain, Calculator, ClipboardCheck, Award, BookOpen,
+  Network, AlertTriangle, UserMinus, Moon, Brain, Calculator, ClipboardCheck, Award, BadgeCheck, BookOpen,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { DisciplineTopic } from "@/components/DisciplineTopicPage";
@@ -35,7 +35,7 @@ import content from "@/content/hrd.json";
 // those Labour Welfare unit pages link back here as "detailed notes".
 
 const ICONS: Record<string, LucideIcon> = {
-  Network, AlertTriangle, UserMinus, Moon, Brain, Calculator, ClipboardCheck, Award, BookOpen,
+  Network, AlertTriangle, UserMinus, Moon, Brain, Calculator, ClipboardCheck, Award, BadgeCheck, BookOpen,
 };
 
 export type HrdUnit = { number: number; title: string; topics: DisciplineTopic[] };
