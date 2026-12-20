@@ -1,0 +1,77 @@
+{
+  "_comment": "Search-tuned HRM topics with full page content (overview, contents, FAQ). Read by src/components/HRTopicsSection.tsx (the site) and scripts/generate-og-previews.mjs (prerendered pages under /hr). 'icon' is a lucide-react icon name registered in src/lib/hrmTopics.ts.",
+  "topics": [
+    {
+      "label": "Job Evaluation",
+      "slug": "job-evaluation",
+      "icon": "Scale",
+      "desc": "From job analysis, job description, job specification and job design to job evaluation, trade unions, and the ranking, grading, factor comparison and point rating methods — complete notes in seven parts",
+      "seoTitle": "Job Evaluation Notes: Methods & Process",
+      "metaDescription": "Job evaluation notes in 7 parts: job analysis, job description, job specification, job design, process, trade unions, ranking, grading and point rating.",
+      "keywords": [
+        "job evaluation",
+        "job evaluation methods",
+        "job analysis",
+        "job description and job specification",
+        "job design",
+        "point rating method",
+        "factor comparison method",
+        "job ranking and job grading"
+      ],
+      "overview": [
+        "Job evaluation determines, systematically and analytically, the comparative worth of jobs within an organisation, judged by the skill needed, the responsibility involved, the effort required and the working conditions. It rates the job, not the person, and lays the foundation for an equitable, rational wage structure. This seven-part course builds it up step by step, starting with the information it depends on.",
+        "Parts 1 to 4 cover job analysis (methods, steps and a job analysis sheet), the job description and job specification (contents, purpose, specimens and how the two differ) and job design (approaches, the five job dimensions, and job rotation, enlargement and enrichment). Part 5 explains the concept, need, limitations, process and system of job evaluation and the role of trade unions. Parts 6 and 7 cover the four techniques — job ranking and job grading, then factor comparison and the point rating system with its yardstick, wage survey and wage structure — and compare all four."
+      ],
+      "syllabus": [
+        {
+          "heading": "Parts 1–4 — The groundwork",
+          "items": [
+            "Part 1 — Job analysis: meaning, information provided, methods, steps, applications and a job analysis sheet",
+            "Part 2 — Job description: purpose, contents, preparation and a specimen",
+            "Part 3 — Job specification: contents, purpose, a specimen, and job description vs job specification",
+            "Part 4 — Job design: elements, the five job dimensions, and job rotation, enlargement and enrichment"
+          ]
+        },
+        {
+          "heading": "Parts 5–7 — Job evaluation and its methods",
+          "items": [
+            "Part 5 — Job evaluation: concept, need, benefits and limitations, objectives, process, system and trade unions",
+            "Part 6 — Non-quantitative methods: job ranking (incl. paired comparison) and job grading",
+            "Part 7 — Quantitative methods: factor comparison and point rating, wage survey and wage structure; the four techniques compared"
+          ]
+        }
+      ],
+      "audience": [
+        "MBA, PGDM, BBA and B.Com students preparing for HRM and compensation management papers",
+        "UGC NET/JRF Labour Welfare & HRM (Paper II, code 55) aspirants — Unit II: Job analysis and job evaluation",
+        "HR professionals, compensation and C&B analysts setting up job grades and pay structures"
+      ],
+      "faqs": [
+        {
+          "q": "What is job evaluation?",
+          "a": "Job evaluation is the systematic, analytical process of determining the comparative worth of jobs within an organisation, judged by the skill needed, responsibility involved, effort required and working conditions. It evaluates jobs, not the people doing them, and is the basis of an equitable wage structure."
+        },
+        {
+          "q": "What are the methods of job evaluation?",
+          "a": "There are four. The non-quantitative methods are job ranking (placing whole jobs in order of worth) and job grading (fitting jobs into a predetermined scale of grades). The quantitative methods are factor comparison (comparing jobs factor by factor against key jobs) and the point rating system, which is the most widely used."
+        },
+        {
+          "q": "What is the difference between a job description and a job specification?",
+          "a": "A job description describes the job — what the jobholder does, how, under what conditions and why. A job specification describes the person — the qualifications, experience, skills and qualities needed to do the job."
+        },
+        {
+          "q": "How does the point rating method work?",
+          "a": "Jobs are rated on four factors — skill, responsibility, effort and working conditions — split into sub-factors, each with degrees carrying points. A typical yardstick gives skill 500, responsibility 200, effort 150 and working conditions 150 out of 1,000 points. A job's total points measure its worth, and a wage survey of key jobs converts points into pay."
+        },
+        {
+          "q": "What is the difference between job enlargement and job enrichment?",
+          "a": "Job enlargement adds more tasks at the same level (horizontal loading). Job enrichment adds more responsibility, autonomy and control over the work (vertical loading)."
+        }
+      ],
+      "lwTopics": [
+        "u2-job-analysis",
+        "u2-job-evaluation"
+      ]
+    }
+  ]
+}

@@ -31,6 +31,7 @@ export const DISCIPLINES = [
       { label: "Training & Development",    slug: "training-and-development" },
       { label: "Employee Relations",        slug: "employee-relations" },
       { label: "Talent Management",         slug: "talent-management" },
+      { label: "Job Evaluation",            slug: "job-evaluation" },
     ],
   },
   {
