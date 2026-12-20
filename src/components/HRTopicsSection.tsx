@@ -8,6 +8,7 @@ import {
   Monitor, TrendingUp, BarChart3, CalendarClock, History,
   FileText, Download
 } from "lucide-react";
+import { HRM_RICH_TOPICS } from "@/lib/hrmTopics";
 
 const hrTopics = [
   { label: "Compensation & Benefits", slug: "compensation-and-benefits", icon: DollarSign, desc: "Pay structures, incentives, employee benefits & total rewards strategy" },
@@ -19,6 +20,8 @@ const hrTopics = [
   { label: "HR Analytics", slug: "hr-analytics", icon: BarChart3, desc: "Data-driven HR, workforce metrics, predictive analytics & dashboards" },
   { label: "HR Planning", slug: "human-resource-planning", icon: CalendarClock, desc: "Workforce planning, demand forecasting, succession planning & talent pipelines" },
   { label: "Evolution of HRM", slug: "evolution-of-hrm", icon: History, desc: "From personnel management to strategic HRM — historical development & milestones" },
+  // Topics with full page content (overview, contents, FAQ) — see src/lib/hrmTopics.ts.
+  ...HRM_RICH_TOPICS,
 ];
 
 const HRTopicsSection = () => {
